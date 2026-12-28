@@ -29,8 +29,8 @@ The link holds the sender's **address** and the file's **fingerprint** (SHA-256)
 ```bash
 sudo apt update
 sudo apt install git python3-pip python3-venv
-git clone https://github.com/YOUR_USERNAME/phile.git
-cd phile
+git clone https://github.com/anmoltyagi18/libp2p-.git
+cd libp2p-
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
